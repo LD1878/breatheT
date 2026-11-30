@@ -689,6 +689,61 @@ body.page-contact .nav-links .btn-nav { display: none; }
   flex-direction: column;
   min-height: 360px;
 }
+/* Product packaging shot above or inside the tech box */
+.spec-photo {
+  margin: 0 0 1.4rem;
+  max-width: 28rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 18px 20px;
+}
+.spec-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 320px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+.spec-photo.is-wide {
+  max-width: 40rem;
+}
+.spec-photo.is-wide img {
+  max-height: 240px;
+}
+.spec-card > .spec-photo {
+  margin: 0 0 1.4rem;
+  max-width: none;
+}
+.spec-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 0.4rem;
+}
+.spec-card-photo {
+  min-height: 0;
+  max-width: 28rem;
+  margin-bottom: 1.2rem;
+  padding: 18px 20px;
+}
+.spec-card-photo .spec-photo {
+  margin: 0;
+  border: 0;
+  padding: 0;
+  max-width: none;
+  background: transparent;
+}
+.spec-card-photo.is-wide,
+.spec-card-photo:has(.is-wide) {
+  max-width: 40rem;
+}
+
+@media (max-width: 768px) {
+  .spec-cards { grid-template-columns: 1fr; }
+  .spec-photo { max-width: none; }
+  .spec-photo img { max-height: 260px; }
+}
 .spec-kicker {
   font-size: 0.75rem;
   letter-spacing: 0.18em;
