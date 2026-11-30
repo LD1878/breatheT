@@ -48,6 +48,21 @@
   }, { threshold: 0.12, rootMargin: '0px 0px -32px 0px' });
   qsa('.reveal').forEach((el) => revealObs.observe(el));
 
+  qsa('.film').forEach((film) => {
+    const play = qs('.film-play', film);
+    if (!play) return;
+    play.addEventListener('click', () => {
+      const id = film.dataset.film;
+      if (!id || !/^[\w-]{6,}$/.test(id)) return;
+      const frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+      frame.title = 'Kerry Cottage, on film';
+      frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      frame.allowFullscreen = true;
+      film.replaceChildren(frame);
+    });
+  });
+
   const jumpLinks = qsa('.case-jump a');
   if (jumpLinks.length) {
     const jumpObs = new IntersectionObserver((entries) => {
