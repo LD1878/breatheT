@@ -682,19 +682,28 @@ body.page-contact .nav-links .btn-nav { display: none; }
   letter-spacing: 0.04em;
 }
 .spec-card {
-  background: var(--paper);
+  background: var(--wash);
   border: 1px solid var(--line);
   padding: 28px 28px 24px;
   display: flex;
   flex-direction: column;
-  min-height: 360px;
+  min-height: 0;
 }
-/* Product packaging shot inside the tech box */
-.spec-photo {
-  margin: 0 0 1.4rem;
+/*
+  Product pages: one white card for packaging + specs.
+  Studio-white JPEGs blend into the card so no nested photo stage.
+*/
+.inner-page .spec-card-split,
+.inner-page .spec-card-stack,
+.inner-page .spec-card-dual {
   background: #fff;
-  border: 1px solid var(--line);
-  padding: 18px 20px;
+  border-color: var(--plaster-3);
+}
+.spec-photo {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
 }
 .spec-photo img {
   display: block;
@@ -706,48 +715,82 @@ body.page-contact .nav-links .btn-nav { display: none; }
   margin: 0 auto;
 }
 .spec-photo.is-wide img {
-  max-height: 200px;
+  max-height: 180px;
   width: 100%;
 }
-.spec-card > .spec-photo {
-  margin: 0 auto 1.6rem;
-  max-width: 18rem;
+.spec-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
 }
-.spec-card > .spec-photo.is-wide {
-  max-width: 36rem;
-}
-/* Dual-application products (AeroBond, AeroGel): photo beside Walls/Floor */
-.spec-card-dual {
-  min-height: 0;
+.spec-body .spec-job { margin-bottom: 1.2rem; }
+.spec-body .spec-grid { margin-bottom: auto; }
+.spec-body .spec-price { margin-top: 16px; }
+
+/* Bag products: photo left, specs right on one white card */
+.spec-card-split {
   display: grid;
-  grid-template-columns: minmax(11rem, 15rem) minmax(0, 1fr);
-  gap: 24px 40px;
-  align-items: stretch;
+  grid-template-columns: minmax(10rem, 14rem) minmax(0, 1fr);
+  gap: 12px 36px;
+  align-items: center;
 }
-.spec-card-dual > .spec-photo {
+.spec-card-split > .spec-photo {
+  align-self: center;
+  width: 100%;
+}
+.spec-card-split > .spec-photo img {
+  max-height: 280px;
+}
+
+/*
+  Wide packaging (PerliMat, GelPanel): same side-by-side idea as bags,
+  with a wider photo column so landscape shots don't float as a thin strip.
+*/
+.spec-card-stack {
+  display: grid;
+  grid-template-columns: minmax(16rem, 1.15fr) minmax(0, 1fr);
+  gap: 12px 36px;
+  align-items: center;
+}
+.spec-card-stack > .spec-photo {
+  width: 100%;
   max-width: none;
   margin: 0;
-  align-self: center;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #fff;
 }
-.spec-card-dual > .spec-photo img {
-  max-height: 320px;
-}
-.spec-card-dual > .spec-photo.is-wide {
-  grid-column: 1 / -1;
-  max-width: none;
+.spec-card-stack > .spec-photo img {
+  max-height: 220px;
+  width: 100%;
   height: auto;
 }
-.spec-card-dual > .spec-photo.is-wide img {
-  max-height: 200px;
+
+/* Dual-application (AeroBond, AeroGel) */
+.spec-card-dual {
+  display: grid;
+  grid-template-columns: minmax(10rem, 14rem) minmax(0, 1fr);
+  gap: 12px 36px;
+  align-items: center;
+}
+.spec-card-dual > .spec-photo {
   width: 100%;
 }
-.spec-card-dual > .spec-photo.is-wide + .spec-apps {
-  grid-column: 1 / -1;
+.spec-card-dual > .spec-photo img {
+  max-height: 300px;
+}
+.spec-card-dual.spec-card-wide {
+  grid-template-columns: minmax(16rem, 1.15fr) minmax(0, 1fr);
+  gap: 12px 36px;
+  align-items: center;
+}
+.spec-card-dual.spec-card-wide > .spec-photo {
+  max-width: none;
+  margin: 0;
+  width: 100%;
+}
+.spec-card-dual.spec-card-wide > .spec-photo img {
+  max-height: 220px;
+  width: 100%;
+  height: auto;
 }
 .spec-card-dual h2 {
   font-size: 1.15rem;
@@ -782,23 +825,33 @@ body.page-contact .nav-links .btn-nav { display: none; }
 }
 
 @media (max-width: 900px) {
+  .spec-card-split,
+  .spec-card-stack,
   .spec-card-dual {
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 18px;
+    justify-items: center;
   }
-  .spec-card-dual > .spec-photo {
-    max-width: 14rem;
-    margin: 0 auto;
-    height: auto;
+  .spec-card-split > .spec-photo,
+  .spec-card-dual:not(.spec-card-wide) > .spec-photo {
+    max-width: 12rem;
   }
-  .spec-card-dual > .spec-photo.is-wide {
-    max-width: none;
+  .spec-card-stack > .spec-photo,
+  .spec-card-dual.spec-card-wide > .spec-photo {
+    max-width: 28rem;
+  }
+  .spec-card-split > .spec-body,
+  .spec-card-stack > .spec-body,
+  .spec-card-dual > .spec-apps {
+    width: 100%;
   }
 }
 @media (max-width: 768px) {
-  .spec-photo img { max-height: 240px; }
-  .spec-card > .spec-photo { max-width: 14rem; }
-  .spec-card > .spec-photo.is-wide { max-width: none; }
+  .spec-photo img { max-height: 220px; }
+  .spec-card-split > .spec-photo img,
+  .spec-card-dual > .spec-photo img { max-height: 240px; }
+  .spec-card-stack > .spec-photo img,
+  .spec-card-dual.spec-card-wide > .spec-photo img { max-height: 160px; }
   .spec-apps { grid-template-columns: 1fr; gap: 0; }
   .spec-app + .spec-app {
     border-left: 0;
