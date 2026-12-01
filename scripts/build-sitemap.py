@@ -37,7 +37,6 @@ LLMS_SECTIONS: list[tuple[str, list[str]]] = [
             "/solutions/internal-walls/",
             "/solutions/external-walls/",
             "/solutions/floors/",
-            "/display/",
         ],
     ),
     (
@@ -54,6 +53,10 @@ LLMS_SECTIONS: list[tuple[str, list[str]]] = [
             "/products/perlistruct/",
             "/products/perlilay/",
             "/products/perlimat/",
+            "/products/breatheprimer/",
+            "/products/breathepaint/",
+            "/products/geogrid/",
+
         ],
     ),
     ("Journal", ["/guides/"]),
@@ -65,10 +68,6 @@ LLMS_SECTIONS: list[tuple[str, list[str]]] = [
             "/projects/kerry-cottage-perthshire/",
             "/projects/bristol-mansion-block/",
         ],
-    ),
-    (
-        "Who it is for",
-        ["/for-homeowners/", "/for-architects/", "/for-installers/"],
     ),
     ("Company", ["/about/", "/glossary/"]),
 ]

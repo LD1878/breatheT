@@ -17,54 +17,100 @@ ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "content" / "journal"
 GUIDES = ROOT / "guides"
 SITE = "https://www.breathetherm.co.uk"
-CSS_VER = "journal5"
+CSS_VER = "nav8"
 
 
 NAV_LINKS = """\
-                <a href="{p}solutions/#problem">The Problem</a>
-                <a href="{p}solutions/#approach">The System</a>
-                <a href="{p}products/">Products</a>
-                <a href="{p}projects/">Projects</a>
-                <a href="{p}will-it-work/">Will it work?</a>
-                <a href="{p}guides/#faq">FAQs</a>
-                <a href="{p}guides/#journal">Journal</a>
-                <a href="{p}contact/" class="btn btn-primary btn-nav">Book assessment</a>"""
+                <div class="nav-item">
+                    <a href="{p}solutions/">Solutions</a>
+                    <div class="nav-sub">
+                        <a href="{p}solutions/internal-walls/">Internal walls</a>
+                        <a href="{p}solutions/external-walls/">External walls</a>
+                        <a href="{p}solutions/floors/">Floors</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="{p}products/">Products</a>
+                    <div class="nav-sub nav-sub-wide">
+                        <a href="{p}products/perlitherm/">PerliTherm</a>
+                        <a href="{p}products/gelpanel/">GelPanel</a>
+                        <a href="{p}products/perliscatch/">PerliScratch</a>
+                        <a href="{p}products/perlimessh/">PerliMesh</a>
+                        <a href="{p}products/aerobond/">AeroBond</a>
+                        <a href="{p}products/perlifinish/">PerliFinish</a>
+                        <a href="{p}products/perlibase/">PerliBase</a>
+                        <a href="{p}products/perlistruct/">PerliStruct</a>
+                        <a href="{p}products/perlilay/">PerliFlow</a>
+                        <a href="{p}products/perlimat/">PerliMat</a>
+                        <a href="{p}products/geogrid/">GeoGrid</a>
+                        <a href="{p}products/breatheprimer/">BreathePrimer</a>
+                        <a href="{p}products/breathepaint/">BreathePaint</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="{p}projects/">Projects</a>
+                    <div class="nav-sub">
+                        <a href="{p}projects/kerry-cottage-perthshire/">Kerry Cottage, Perthshire</a>
+                        <a href="{p}projects/kerry-cottage/">Cotswold farmhouse</a>
+                        <a href="{p}projects/bristol-mansion-block/">Bristol mansion block</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="{p}guides/">Advice</a>
+                    <div class="nav-sub">
+                        <a href="{p}will-it-work/">Will it work?</a>
+                        <a href="{p}guides/">Journal</a>
+                        <a href="{p}guides/#faq">FAQs</a>
+                        <a href="{p}glossary/">Glossary</a>
+                        <a href="{p}about/">About</a>
+                    </div>
+                </div>
+                <a href="{p}contact/" class="btn btn-primary btn-nav">Contact</a>
+            """
 
 MOBILE_NAV = """\
-        <span class="mobile-label">Paths</span>
-        <a href="{p}for-homeowners/">Homeowners</a>
-        <a href="{p}for-architects/">Architects</a>
-        <a href="{p}for-installers/">Installers</a>
-        <a href="{p}about/">About</a>
-        <a href="{p}will-it-work/">Will it work?</a>
-        <a href="{p}contact/">Book assessment</a>
-        <span class="mobile-label">Applications</span>
-        <a href="{p}solutions/">The Problem</a>
-        <a href="{p}solutions/">The System</a>
-        <a href="{p}solutions/internal-walls/">Internal walls</a>
-        <a href="{p}solutions/external-walls/">External walls</a>
-        <a href="{p}solutions/floors/">Floors</a>
-        <a href="{p}display/">Demo house</a>
-        <span class="mobile-label">Products</span>
-        <a href="{p}products/">Products</a>
-        <a href="{p}products/perlitherm/">PerliTherm</a>
-        <a href="{p}products/gelpanel/">AeroGel</a>
-        <a href="{p}products/perliscatch/">PerliScratch</a>
-        <a href="{p}products/perlimessh/">PerliMesh</a>
-        <a href="{p}products/aerobond/">AeroBond</a>
-        <a href="{p}products/perlifinish/">PerliFinish</a>
-        <a href="{p}products/perlibase/">PerliBase</a>
-        <a href="{p}products/perlistruct/">PerliStruct</a>
-        <a href="{p}products/perlilay/">PerliScreed</a>
-        <a href="{p}products/perlimat/">PerliMat</a>
-        <span class="mobile-label">Projects and journal</span>
-        <a href="{p}projects/">Projects</a>
-        <a href="{p}projects/kerry-cottage-perthshire/">Kerry Cottage, Perthshire</a>
-        <a href="{p}projects/kerry-cottage/">17th-century Cotswold farmhouse</a>
-        <a href="{p}projects/bristol-mansion-block/">Victorian mansion block, Bristol</a>
-        <a href="{p}guides/">Journal</a>
-        <a href="{p}privacy/">Privacy</a>
-        <a href="tel:01285407088">01285 407088</a>"""
+        <details class="mobile-group">
+            <summary>Solutions</summary>
+            <a href="{p}solutions/">Overview</a>
+            <a href="{p}solutions/internal-walls/">Internal walls</a>
+            <a href="{p}solutions/external-walls/">External walls</a>
+            <a href="{p}solutions/floors/">Floors</a>
+        </details>
+        <details class="mobile-group">
+            <summary>Products</summary>
+            <a href="{p}products/">All products</a>
+            <a href="{p}products/perliscatch/">PerliScratch</a>
+            <a href="{p}products/perlitherm/">PerliTherm</a>
+            <a href="{p}products/aerobond/">AeroBond</a>
+            <a href="{p}products/gelpanel/">GelPanel</a>
+            <a href="{p}products/perlifinish/">PerliFinish</a>
+            <a href="{p}products/perlimessh/">PerliMesh</a>
+            <a href="{p}products/perlimat/">PerliMat</a>
+            <a href="{p}products/perlibase/">PerliBase</a>
+            <a href="{p}products/perlistruct/">PerliStruct</a>
+            <a href="{p}products/perlilay/">PerliFlow</a>
+            <a href="{p}products/geogrid/">GeoGrid</a>
+            <a href="{p}products/breatheprimer/">BreathePrimer</a>
+            <a href="{p}products/breathepaint/">BreathePaint</a>
+        </details>
+        <details class="mobile-group">
+            <summary>Projects</summary>
+            <a href="{p}projects/">All projects</a>
+            <a href="{p}projects/kerry-cottage-perthshire/">Kerry Cottage, Perthshire</a>
+            <a href="{p}projects/kerry-cottage/">Cotswold farmhouse</a>
+            <a href="{p}projects/bristol-mansion-block/">Bristol mansion block</a>
+        </details>
+        <details class="mobile-group">
+            <summary>Advice</summary>
+            <a href="{p}will-it-work/">Will it work?</a>
+            <a href="{p}guides/">Journal</a>
+            <a href="{p}guides/#faq">FAQs</a>
+            <a href="{p}glossary/">Glossary</a>
+            <a href="{p}about/">About</a>
+        </details>
+        <a href="{p}contact/">Contact</a>
+        <a href="tel:01285407088">01285 407088</a>
+    """
 
 FOOTER = """\
     <footer class="site-footer grain">
@@ -76,18 +122,12 @@ FOOTER = """\
                 <p>Breathable mineral insulation for the UK’s pre-1919 and listed buildings. Walls and floors that can breathe while the home stays warm.</p>
                 <p><a href="tel:01285407088">01285 407088</a><br>
                     <a href="mailto:hello@breathetherm.co.uk">hello@breathetherm.co.uk</a></p>
-                <p class="footer-audiences">
-                    <a href="{p}for-homeowners/" data-role="owner">Homeowners</a>
-                    <a href="{p}for-architects/" data-role="architect">Architects</a>
-                    <a href="{p}for-installers/" data-role="installer">Installers</a>
-                </p>
                 <p>Company no: 16491516 &nbsp;·&nbsp; VAT: 505 972 871</p>
             </div>
             <div class="footer-col">
                 <h5>Navigate</h5>
-                <a href="{p}solutions/#problem">The Problem</a>
-                <a href="{p}solutions/#approach">The System</a>
-                <a href="{p}solutions/internal-walls/">Layer Guide</a>
+                <a href="{p}solutions/">Solutions</a>
+                <a href="{p}solutions/internal-walls/">Internal walls</a>
                 <a href="{p}solutions/external-walls/">External walls</a>
                 <a href="{p}solutions/floors/">Floors</a>
                 <a href="{p}projects/">Projects</a>
@@ -95,29 +135,28 @@ FOOTER = """\
                 <a href="{p}glossary/">Glossary</a>
             </div>
             <div class="footer-col">
-                <h5>For you</h5>
-                <a href="{p}for-homeowners/">Homeowners</a>
-                <a href="{p}for-architects/">Architects</a>
-                <a href="{p}for-installers/">Installers</a>
+                <h5>Visit</h5>
                 <a href="{p}about/">About</a>
                 <a href="{p}will-it-work/">Will it work?</a>
-                <a href="{p}contact/">Book assessment</a>
-                <a href="{p}display/">Demo house</a>
+                <a href="{p}contact/">Contact</a>
                 <a href="{p}privacy/">Privacy</a>
             </div>
             <div class="footer-col">
                 <h5>Products</h5>
                 <a href="{p}products/">Products</a>
-                <a href="{p}products/perlitherm/">PerliTherm</a>
-                <a href="{p}products/gelpanel/">AeroGel</a>
                 <a href="{p}products/perliscatch/">PerliScratch</a>
-                <a href="{p}products/perlimessh/">PerliMesh</a>
+                <a href="{p}products/perlitherm/">PerliTherm</a>
                 <a href="{p}products/aerobond/">AeroBond</a>
+                <a href="{p}products/gelpanel/">GelPanel</a>
                 <a href="{p}products/perlifinish/">PerliFinish</a>
+                <a href="{p}products/perlimessh/">PerliMesh</a>
+                <a href="{p}products/perlimat/">PerliMat</a>
                 <a href="{p}products/perlibase/">PerliBase</a>
                 <a href="{p}products/perlistruct/">PerliStruct</a>
-                <a href="{p}products/perlilay/">PerliScreed</a>
-                <a href="{p}products/perlimat/">PerliMat</a>
+                <a href="{p}products/perlilay/">PerliFlow</a>
+                <a href="{p}products/geogrid/">GeoGrid</a>
+                <a href="{p}products/breatheprimer/">BreathePrimer</a>
+                <a href="{p}products/breathepaint/">BreathePaint</a>
             </div>
         </div>
         <div class="footer-base">
@@ -406,6 +445,10 @@ def page_shell(
 {main}
     </main>
 {footer}
+    <div class="mobile-cta" id="mobileCta">
+        <a href="tel:01285407088" class="btn btn-ghost">Call</a>
+        <a href="{prefix}contact/" class="btn btn-primary">Enquire</a>
+    </div>
     <script src="{prefix}main.js"></script>
 </body>
 </html>

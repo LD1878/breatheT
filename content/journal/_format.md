@@ -45,7 +45,6 @@ faq:                # 4 to 6 questions a searcher or model would ask after the a
 - Each product in `products:` must appear as a link in the body.
 - Link related posts by slug (`/guides/<slug>/`), not by homepage.
 - Link `/solutions/internal-walls/`, `/solutions/floors/` or `/solutions/external-walls/` when the build-up is the point.
-- Link `/for-architects/` when consent, WTA or specification is the point.
 - Link `/contact/` once, near the end, as the action.
 - Do not link the same URL twice in one section.
 

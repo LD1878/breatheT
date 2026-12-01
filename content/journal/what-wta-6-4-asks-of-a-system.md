@@ -25,7 +25,7 @@ products:
   - name: PerliScratch
     href: /products/perliscatch/
     note: Corresponds to WTA-certified renovation-plaster practice on masonry.
-  - name: AeroGel
+  - name: GelPanel
     href: /products/gelpanel/
     note: Thin mineral insulation where the guideline still expects the wall to dry.
 related:
@@ -84,7 +84,7 @@ WTA also certifies products, including renovation plasters designed to work with
 
 A WTA-certified bag applied as part of a vapour-closed stack, or applied to a wall that is still taking rain through failed pointing, is not a WTA 6-4 specification. The guideline is about the system. The product certification is one input to that system.
 
-[AeroGel](/products/gelpanel/) is the thin mineral layer for geometry the plaster coats cannot occupy. It still has to sit in a vapour-open sequence, which is what the [internal wall layer guide](/solutions/internal-walls/) sets out.
+[GelPanel](/products/gelpanel/) is the thin mineral layer for geometry the plaster coats cannot occupy. It still has to sit in a vapour-open sequence, which is what the [internal wall layer guide](/solutions/internal-walls/) sets out.
 
 > It is about understanding how insulation and moisture interact, not simply achieving a U-value.
 
@@ -92,14 +92,14 @@ A WTA-certified bag applied as part of a vapour-closed stack, or applied to a wa
 
 We specify from the wall: masonry, plaster, pointing, exposure, ventilation and junctions. That survey method is written up in [reading a wall before specifying thickness](/guides/reading-a-wall-before-specifying-thickness/).
 
-We then choose a vapour-open build-up. PerliScratch keys to the masonry. PerliTherm does the thermal work in the plane. AeroGel is used where thickness would harm character or drying at a detail. Indoor moisture is treated as a ventilation problem as well as a wall problem.
+We then choose a vapour-open build-up. PerliScratch keys to the masonry. PerliTherm does the thermal work in the plane. GelPanel is used where thickness would harm character or drying at a detail. Indoor moisture is treated as a ventilation problem as well as a wall problem.
 
 Where the case needs numbers, we run hygrothermal modelling rather than arguing from a brochure. Listed buildings pick up [listed building consent](/guides/internal-insulation-listed-building-consent/) as a parallel track. WTA thinking does not replace consent. It makes the technical part of the application something an officer can respect.
 
-Architects can request the [technical pack](/for-architects/), which includes WTA data and modelling notes. If you are at the start of a project, [book a free assessment](/contact/) and we will say whether WTA 6-4 principles are enough on their own, or whether WTA 6-5 numbers should sit in the file.
+If you are at the start of a project, [book a free assessment](/contact/) and we will say whether WTA 6-4 principles are enough on their own, or whether WTA 6-5 numbers should sit in the file.
 
 ## What to put in a WTA-informed specification pack
 
-A useful pack is short and specific. It names the masonry, the exposure, the proposed coats with thicknesses, and the drying argument. It attaches product data for PerliScratch, PerliTherm and any AeroGel layer, plus a drawing of the reveals and floor junctions.
+A useful pack is short and specific. It names the masonry, the exposure, the proposed coats with thicknesses, and the drying argument. It attaches product data for PerliScratch, PerliTherm and any GelPanel layer, plus a drawing of the reveals and floor junctions.
 
 If the case needs numbers, include the hygrothermal output and the assumptions behind it. If the building is listed, include the character note so the technical file and the consent file describe the same wall. Officers should not have to reconstruct the specification from a brochure.

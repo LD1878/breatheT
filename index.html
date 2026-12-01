@@ -27,7 +27,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=home-links">
+    <link rel="stylesheet" href="styles.css?v=nav8">
 
 
     <script type="application/ld+json">
@@ -61,55 +61,99 @@
             <a class="nav-logo" href="./">
                 <img src="./assets/images/breathetherm-logo.png" alt="BreatheTherm">
             </a>
-            <nav class="nav-links" aria-label="Main navigation">
-                <a href="./solutions/#problem">The Problem</a>
-                <a href="./solutions/#approach">The System</a>
-                <a href="./products/">Products</a>
-                <a href="./projects/">Projects</a>
-                <a href="./will-it-work/">Will it work?</a>
-                <a href="./guides/#faq">FAQs</a>
-                <a href="./guides/#journal">Journal</a>
-                <a href="./contact/" class="btn btn-primary btn-nav">Book assessment</a>
+                        <nav class="nav-links" aria-label="Main navigation">
+                <div class="nav-item">
+                    <a href="./solutions/">Solutions</a>
+                    <div class="nav-sub">
+                        <a href="./solutions/internal-walls/">Internal walls</a>
+                        <a href="./solutions/external-walls/">External walls</a>
+                        <a href="./solutions/floors/">Floors</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="./products/">Products</a>
+                    <div class="nav-sub nav-sub-wide">
+                        <a href="./products/perlitherm/">PerliTherm</a>
+                        <a href="./products/gelpanel/">GelPanel</a>
+                        <a href="./products/perliscatch/">PerliScratch</a>
+                        <a href="./products/perlimessh/">PerliMesh</a>
+                        <a href="./products/aerobond/">AeroBond</a>
+                        <a href="./products/perlifinish/">PerliFinish</a>
+                        <a href="./products/perlibase/">PerliBase</a>
+                        <a href="./products/perlistruct/">PerliStruct</a>
+                        <a href="./products/perlilay/">PerliFlow</a>
+                        <a href="./products/perlimat/">PerliMat</a>
+                        <a href="./products/geogrid/">GeoGrid</a>
+                        <a href="./products/breatheprimer/">BreathePrimer</a>
+                        <a href="./products/breathepaint/">BreathePaint</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="./projects/">Projects</a>
+                    <div class="nav-sub">
+                        <a href="./projects/kerry-cottage-perthshire/">Kerry Cottage, Perthshire</a>
+                        <a href="./projects/kerry-cottage/">Cotswold farmhouse</a>
+                        <a href="./projects/bristol-mansion-block/">Bristol mansion block</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="./guides/">Advice</a>
+                    <div class="nav-sub">
+                        <a href="./will-it-work/">Will it work?</a>
+                        <a href="./guides/">Journal</a>
+                        <a href="./guides/#faq">FAQs</a>
+                        <a href="./glossary/">Glossary</a>
+                        <a href="./about/">About</a>
+                    </div>
+                </div>
+                <a href="./contact/" class="btn btn-primary btn-nav">Contact</a>
             </nav>
             <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
         </div>
     </header>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
-        <span class="mobile-label">Paths</span>
-        <a href="./for-homeowners/">Homeowners</a>
-        <a href="./for-architects/">Architects</a>
-        <a href="./for-installers/">Installers</a>
-        <a href="./about/">About</a>
-        <a href="./will-it-work/">Will it work?</a>
-        <a href="./contact/">Book assessment</a>
-        <span class="mobile-label">Applications</span>
-        <a href="./solutions/">The Problem</a>
-        <a href="./solutions/">The System</a>
-        <a href="./solutions/internal-walls/">Internal walls</a>
-        <a href="./solutions/external-walls/">External walls</a>
-        <a href="./solutions/floors/">Floors</a>
-        <a href="./display/">Demo house</a>
-        <span class="mobile-label">Products</span>
-        <a href="./products/">Products</a>
-        <a href="./products/perlitherm/">PerliTherm</a>
-        <a href="./products/gelpanel/">AeroGel</a>
-        <a href="./products/perliscatch/">PerliScratch</a>
-        <a href="./products/perlimessh/">PerliMesh</a>
-        <a href="./products/aerobond/">AeroBond</a>
-        <a href="./products/perlifinish/">PerliFinish</a>
-        <a href="./products/perlibase/">PerliBase</a>
-        <a href="./products/perlistruct/">PerliStruct</a>
-        <a href="./products/perlilay/">PerliScreed</a>
-        <a href="./products/perlimat/">PerliMat</a>
-        <span class="mobile-label">Projects and journal</span>
-        <a href="./projects/">Projects</a>
-        <a href="./projects/kerry-cottage-perthshire/">Kerry Cottage, Perthshire</a>
-        <a href="./projects/kerry-cottage/">17th-century Cotswold farmhouse</a>
-        <a href="./projects/bristol-mansion-block/">Victorian mansion block, Bristol</a>
-        <a href="./guides/">Journal</a>
-        <a href="./privacy/">Privacy</a>
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <details class="mobile-group">
+            <summary>Solutions</summary>
+            <a href="./solutions/">Overview</a>
+            <a href="./solutions/internal-walls/">Internal walls</a>
+            <a href="./solutions/external-walls/">External walls</a>
+            <a href="./solutions/floors/">Floors</a>
+        </details>
+        <details class="mobile-group">
+            <summary>Products</summary>
+            <a href="./products/">All products</a>
+            <a href="./products/perliscatch/">PerliScratch</a>
+            <a href="./products/perlitherm/">PerliTherm</a>
+            <a href="./products/aerobond/">AeroBond</a>
+            <a href="./products/gelpanel/">GelPanel</a>
+            <a href="./products/perlifinish/">PerliFinish</a>
+            <a href="./products/perlimessh/">PerliMesh</a>
+            <a href="./products/perlimat/">PerliMat</a>
+            <a href="./products/perlibase/">PerliBase</a>
+            <a href="./products/perlistruct/">PerliStruct</a>
+            <a href="./products/perlilay/">PerliFlow</a>
+            <a href="./products/geogrid/">GeoGrid</a>
+            <a href="./products/breatheprimer/">BreathePrimer</a>
+            <a href="./products/breathepaint/">BreathePaint</a>
+        </details>
+        <details class="mobile-group">
+            <summary>Projects</summary>
+            <a href="./projects/">All projects</a>
+            <a href="./projects/kerry-cottage-perthshire/">Kerry Cottage, Perthshire</a>
+            <a href="./projects/kerry-cottage/">Cotswold farmhouse</a>
+            <a href="./projects/bristol-mansion-block/">Bristol mansion block</a>
+        </details>
+        <details class="mobile-group">
+            <summary>Advice</summary>
+            <a href="./will-it-work/">Will it work?</a>
+            <a href="./guides/">Journal</a>
+            <a href="./guides/#faq">FAQs</a>
+            <a href="./glossary/">Glossary</a>
+            <a href="./about/">About</a>
+        </details>
+        <a href="./contact/">Contact</a>
         <a href="tel:01285407088">01285 407088</a>
     </nav>
 
@@ -121,7 +165,6 @@
                     Cut heating bills
                     <span>without degrading your heritage property</span>
                 </h1>
-                <p class="hero-sub reveal-hero d2">A breathable insulation system for older solid-wall buildings, improving thermal performance with minimal build-up while respecting moisture movement and traditional construction.</p>
                 <p class="hero-sub reveal-hero d2">Vapour-open mineral insulation for pre-1919 buildings. Your walls and floor can breathe while your home stays warm.</p>
                 <div class="hero-ctas reveal-hero d3">
                     <a href="#contact" class="btn btn-primary">Book assessment</a>
@@ -137,37 +180,7 @@
                 <img src="assets/images/london-stock-brick-terrace.jpg" alt="London stock brick terrace with a white stucco ground floor, arched doors and iron balconies">
             </div>
         </section>
-<section id="about" class="band band-wash grain" aria-labelledby="about-title">
-            <div class="container">
-                <div class="section-lead">
-                    <p class="eyebrow">About you</p>
-                    <h2 id="about-title">Tailored support for every enquiry</h2>
-                    <p>Each path is different. Every outcome is the same: a better, healthier, more efficient building.</p>
-                </div>
-
-                <div class="about-bento doors">
-                    <article class="about-cell about-owners">
-                        <p class="about-kicker">Owners</p>
-                        <h3>Future-proof your heritage building.</h3>
-                        <p>Reduce energy bills and eliminate damp without compromising the character or fabric of the construction.</p>
-                        <a href="for-homeowners/" class="text-link" data-role="owner">Book free assessment</a>
-                    </article>
-                    <article class="about-cell">
-                        <p class="about-kicker">Architects &amp; Conservation Officers</p>
-                        <h3>Specify the most sensitive buildings.</h3>
-                        <p>Full technical support from design stage to site sign-off and LPA approval.</p>
-                        <a href="for-architects/#technical-pack" class="text-link" data-role="architect">Request the technical pack</a>
-                    </article>
-                    <article class="about-cell">
-                        <p class="about-kicker">Installers &amp; Contractors</p>
-                        <h3>Join the approved installer network.</h3>
-                        <p>The UK’s 5.9 million pre-1919 buildings are waiting to be retrofitted properly. First in your area.</p>
-                        <a href="for-installers/" class="text-link" data-role="installer">Become certified</a>
-                    </article>
-                </div>
-            </div>
-        </section>
-        <section id="applications" class="band band-paper" aria-labelledby="applications-title">
+<section id="applications" class="band band-paper" aria-labelledby="applications-title">
             <div class="container">
                 <div class="section-lead">
                     <p class="eyebrow">Where it goes</p>
@@ -177,11 +190,11 @@
                 <div class="teaser-grid">
                     <article class="teaser-card">
                         <a href="solutions/internal-walls/">
-                            <img src="assets/images/kerry-cottage-aeroboard-install.webp" alt="Two installers fixing AeroBoard over the mineral base on a Kerry Cottage wall" loading="lazy">
+                            <img src="assets/images/kerry-cottage-aeroboard-install.webp" alt="Two installers fixing GelPanel over the mineral base on a Kerry Cottage wall" loading="lazy">
                         </a>
                         <div class="teaser-body">
                             <h3>Internal walls</h3>
-                            <p>A breathable lining on solid stone or brick: PerliScratch to regularise, PerliTherm for the body, AeroBoard where the profile has to stay slim.</p>
+                            <p>A breathable lining on solid stone or brick: PerliScratch to regularise, PerliTherm for the body, GelPanel where the profile has to stay slim.</p>
                             <a class="text-link" href="solutions/internal-walls/">See the wall build-up</a>
                         </div>
                     </article>
@@ -303,6 +316,7 @@
                     <form class="lead-form" id="leadForm" data-lead-form data-form-name="Free assessment request" data-success="formSuccess" novalidate>
                         <input type="checkbox" name="botcheck" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
                         <input type="hidden" name="audience" id="audienceDoor" value="">
+                        <input type="hidden" name="product" id="c-product" value="">
                         <div class="contact-step is-on" data-step="1" id="contactStep1">
                             <p class="step-label">Step 1 of 2</p>
                             <fieldset>
@@ -365,7 +379,7 @@
             </div>
         </section>
     </main>
-    <footer class="site-footer grain">
+        <footer class="site-footer grain">
         <div class="container footer-main">
             <div class="footer-brand">
                 <a class="footer-logo" href="./">
@@ -374,49 +388,41 @@
                 <p>Breathable mineral insulation for the UK’s pre-1919 and listed buildings. Walls and floors that can breathe while the home stays warm.</p>
                 <p><a href="tel:01285407088">01285 407088</a><br>
                     <a href="mailto:hello@breathetherm.co.uk">hello@breathetherm.co.uk</a></p>
-                <p class="footer-audiences">
-                    <a href="./for-homeowners/" data-role="owner">Homeowners</a>
-                    <a href="./for-architects/" data-role="architect">Architects</a>
-                    <a href="./for-installers/" data-role="installer">Installers</a>
-                </p>
                 <p>Company no: 16491516 &nbsp;·&nbsp; VAT: 505 972 871</p>
             </div>
             <div class="footer-col">
                 <h5>Navigate</h5>
-                <a href="./solutions/#problem">The Problem</a>
-                <a href="./solutions/#approach">The System</a>
+                <a href="./solutions/">Solutions</a>
                 <a href="./solutions/internal-walls/">Internal walls</a>
                 <a href="./solutions/external-walls/">External walls</a>
                 <a href="./solutions/floors/">Floors</a>
                 <a href="./projects/">Projects</a>
-                <a href="./projects/kerry-cottage-perthshire/">Kerry Cottage</a>
                 <a href="./guides/">Journal</a>
                 <a href="./glossary/">Glossary</a>
             </div>
             <div class="footer-col">
-                <h5>For you</h5>
-                <a href="./for-homeowners/">Homeowners</a>
-                <a href="./for-architects/">Architects</a>
-                <a href="./for-installers/">Installers</a>
+                <h5>Visit</h5>
                 <a href="./about/">About</a>
                 <a href="./will-it-work/">Will it work?</a>
-                <a href="./contact/">Book assessment</a>
-                <a href="./display/">Demo house</a>
+                <a href="./contact/">Contact</a>
                 <a href="./privacy/">Privacy</a>
             </div>
             <div class="footer-col">
                 <h5>Products</h5>
                 <a href="./products/">Products</a>
-                <a href="./products/perlitherm/">PerliTherm</a>
-                <a href="./products/gelpanel/">AeroGel</a>
                 <a href="./products/perliscatch/">PerliScratch</a>
-                <a href="./products/perlimessh/">PerliMesh</a>
+                <a href="./products/perlitherm/">PerliTherm</a>
                 <a href="./products/aerobond/">AeroBond</a>
+                <a href="./products/gelpanel/">GelPanel</a>
                 <a href="./products/perlifinish/">PerliFinish</a>
+                <a href="./products/perlimessh/">PerliMesh</a>
+                <a href="./products/perlimat/">PerliMat</a>
                 <a href="./products/perlibase/">PerliBase</a>
                 <a href="./products/perlistruct/">PerliStruct</a>
-                <a href="./products/perlilay/">PerliScreed</a>
-                <a href="./products/perlimat/">PerliMat</a>
+                <a href="./products/perlilay/">PerliFlow</a>
+                <a href="./products/geogrid/">GeoGrid</a>
+                <a href="./products/breatheprimer/">BreathePrimer</a>
+                <a href="./products/breathepaint/">BreathePaint</a>
             </div>
         </div>
         <div class="footer-base">
@@ -426,10 +432,9 @@
             </div>
         </div>
     </footer>
-
     <div class="mobile-cta" id="mobileCta">
-        <a href="tel:01285407088" class="btn btn-ghost">01285 407088</a>
-        <a href="#contact" class="btn btn-primary">Book assessment</a>
+        <a href="tel:01285407088" class="btn btn-ghost">Call</a>
+        <a href="#contact" class="btn btn-primary">Enquire</a>
     </div>
 
     <script src="main.js"></script>

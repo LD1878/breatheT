@@ -28,7 +28,7 @@ products:
   - name: PerliFinish
     href: /products/perlifinish/
     note: The breathable lime finish, ready for vapour-open decoration.
-  - name: AeroGel
+  - name: GelPanel
     href: /products/gelpanel/
     note: A thin thermal boost where reveals cannot take a thick lining.
 related:
@@ -44,11 +44,11 @@ faq:
   - q: Why do traditional buildings need breathable insulation?
     a: Stone and brick walls with lime mortar were built without a cavity or a damp-proof membrane. They manage rain and indoor humidity by absorbing and releasing moisture. A vapour-closed board stops that cycle. Breathable lime and perlite insulation keeps the cycle working while cutting heat loss.
   - q: Can lime and perlite insulation still improve U-values?
-    a: Yes. A typical 50mm PerliTherm lining on a 215mm solid brick wall reaches about 0.35 W/m²K. Where space is tight, a 10mm AeroGel layer can take constrained reveals closer to 0.17 W/m²K without a vapour-closed board.
+    a: Yes. A typical 50mm PerliTherm lining on a 215mm solid brick wall reaches about 0.35 W/m²K. Where space is tight, a 10mm GelPanel layer can take constrained reveals closer to 0.17 W/m²K without a vapour-closed board.
   - q: What happens if I use PIR or gypsum on a solid wall?
     a: Foil-faced PIR and dense gypsum are vapour-resistant. They keep indoor humidity and residual masonry moisture on the cold side of the insulation, which raises the risk of interstitial condensation, mould and frost damage. The wall looks finished. The fabric is not safer.
   - q: Which BreatheTherm layers keep a wall vapour-open?
-    a: PerliScratch keys to the masonry, PerliTherm is the insulating body, and PerliFinish is the lime face. AeroGel is added only where thickness is limited. All of those layers are mineral and vapour-open, so the wall can still dry toward the room or the outside.
+    a: PerliScratch keys to the masonry, PerliTherm is the insulating body, and PerliFinish is the lime face. GelPanel is added only where thickness is limited. All of those layers are mineral and vapour-open, so the wall can still dry toward the room or the outside.
 ---
 
 Breathable insulation matters in traditional buildings because the wall has to dry as well as keep heat. Pre-1919 stone and brick were built to absorb rain and indoor humidity, then release that moisture when the weather or the heating allows. Cover those walls with the wrong lining and you restrict that process. The aim of a BreatheTherm specification is simple: warmer walls without unnecessarily restricting moisture movement.
@@ -83,7 +83,7 @@ BreatheTherm combines vapour-open lime and perlite-based renders with optional a
 
 1. [PerliScratch](/products/perliscatch/), a keyed lime-perlite coat so the insulation grips the masonry.
 2. [PerliTherm](/products/perlitherm/), the insulating body: expanded perlite bound with hydraulic lime, typically 50 mm, lambda 0.064 W/m·K.
-3. [AeroBond](/products/aerobond/) and [AeroGel](/products/gelpanel/) where reveals, panelling or room proportions will not take a thicker lining.
+3. [AeroBond](/products/aerobond/) and [GelPanel](/products/gelpanel/) where reveals, panelling or room proportions will not take a thicker lining.
 4. [PerliFinish](/products/perlifinish/), a breathable lime finish ready for vapour-open decoration.
 5. [PerliMesh](/products/perlimessh/) within the coat where the wall needs crack resistance.
 
@@ -103,6 +103,6 @@ None of this means "do not insulate". It means do not insulate with a closed boa
 
 Start with the building, not the product. Confirm it is solid masonry, what the plaster and pointing are, how the wall is exposed, and what the client actually needs from the room. [Will it work?](/will-it-work/) is the short filter. A survey is the real one.
 
-Then specify a vapour-open build-up that can be tailored. PerliTherm does the thermal work in most of the wall plane. AeroGel does it in the tight geometry. PerliScratch and PerliFinish keep the coats compatible with lime. If the building is listed, [internal insulation and listed building consent](/guides/internal-insulation-listed-building-consent/) is the process note, because consent is almost always required.
+Then specify a vapour-open build-up that can be tailored. PerliTherm does the thermal work in most of the wall plane. GelPanel does it in the tight geometry. PerliScratch and PerliFinish keep the coats compatible with lime. If the building is listed, [internal insulation and listed building consent](/guides/internal-insulation-listed-building-consent/) is the process note, because consent is almost always required.
 
-If you are specifying rather than occupying, the [architect pack](/for-architects/) includes WTA data and hygrothermal notes. If you live in the house, [book a free assessment](/contact/) and we will read the wall before anyone talks about millimetres.
+If you live in the house, [book a free assessment](/contact/) and we will read the wall before anyone talks about millimetres.

@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../styles.css?v=journal5">
+    <link rel="stylesheet" href="../../styles.css?v=nav8">
     <meta name="author" content="BreatheTherm">
     <meta name="keywords" content="U-value, internal wall insulation, hygrothermal modelling, breathable insulation, solid wall U-value, interstitial condensation, perlite insulation">
     <meta property="article:published_time" content="2026-11-20">
@@ -82,7 +82,7 @@
     },
     {
       "@type": "Product",
-      "name": "AeroGel",
+      "name": "GelPanel",
       "url": "https://www.breathetherm.co.uk/products/gelpanel/"
     },
     {
@@ -142,7 +142,7 @@
       "name": "What U-value can BreatheTherm achieve on a solid wall?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Depending on thickness and the existing wall, BreatheTherm systems sit between about 0.17 and 0.45 W/m²K. A typical 50mm PerliTherm build-up on 215mm solid brick is about 0.35 W/m²K. Combining PerliTherm with 10mm AeroGel in constrained reveals can reach about 0.17 W/m²K."
+        "text": "Depending on thickness and the existing wall, BreatheTherm systems sit between about 0.17 and 0.45 W/m²K. A typical 50mm PerliTherm build-up on 215mm solid brick is about 0.35 W/m²K. Combining PerliTherm with 10mm GelPanel in constrained reveals can reach about 0.17 W/m²K."
       }
     },
     {
@@ -174,7 +174,7 @@
       "name": "Why not just specify the thickest PerliTherm coat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Because the masonry behind any internal insulation runs colder as the lining gets thicker. Room proportions, joinery and listed fabric also limit thickness. BreatheTherm mixes PerliTherm in the plane with AeroGel at tight junctions, instead of one extreme thickness everywhere."
+        "text": "Because the masonry behind any internal insulation runs colder as the lining gets thicker. Room proportions, joinery and listed fabric also limit thickness. BreatheTherm mixes PerliTherm in the plane with GelPanel at tight junctions, instead of one extreme thickness everywhere."
       }
     }
   ]
@@ -189,14 +189,52 @@
                 <img src="../../assets/images/breathetherm-logo.png" alt="BreatheTherm">
             </a>
             <nav class="nav-links" aria-label="Main navigation">
-                <a href="../../solutions/#problem">The Problem</a>
-                <a href="../../solutions/#approach">The System</a>
-                <a href="../../products/">Products</a>
-                <a href="../../projects/">Projects</a>
-                <a href="../../will-it-work/">Will it work?</a>
-                <a href="../../guides/#faq">FAQs</a>
-                <a href="../../guides/#journal">Journal</a>
-                <a href="../../contact/" class="btn btn-primary btn-nav">Book assessment</a>
+                <div class="nav-item">
+                    <a href="../../solutions/">Solutions</a>
+                    <div class="nav-sub">
+                        <a href="../../solutions/internal-walls/">Internal walls</a>
+                        <a href="../../solutions/external-walls/">External walls</a>
+                        <a href="../../solutions/floors/">Floors</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="../../products/">Products</a>
+                    <div class="nav-sub nav-sub-wide">
+                        <a href="../../products/perlitherm/">PerliTherm</a>
+                        <a href="../../products/gelpanel/">GelPanel</a>
+                        <a href="../../products/perliscatch/">PerliScratch</a>
+                        <a href="../../products/perlimessh/">PerliMesh</a>
+                        <a href="../../products/aerobond/">AeroBond</a>
+                        <a href="../../products/perlifinish/">PerliFinish</a>
+                        <a href="../../products/perlibase/">PerliBase</a>
+                        <a href="../../products/perlistruct/">PerliStruct</a>
+                        <a href="../../products/perlilay/">PerliFlow</a>
+                        <a href="../../products/perlimat/">PerliMat</a>
+                        <a href="../../products/geogrid/">GeoGrid</a>
+                        <a href="../../products/breatheprimer/">BreathePrimer</a>
+                        <a href="../../products/breathepaint/">BreathePaint</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="../../projects/">Projects</a>
+                    <div class="nav-sub">
+                        <a href="../../projects/kerry-cottage-perthshire/">Kerry Cottage, Perthshire</a>
+                        <a href="../../projects/kerry-cottage/">Cotswold farmhouse</a>
+                        <a href="../../projects/bristol-mansion-block/">Bristol mansion block</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="../../guides/">Advice</a>
+                    <div class="nav-sub">
+                        <a href="../../will-it-work/">Will it work?</a>
+                        <a href="../../guides/">Journal</a>
+                        <a href="../../guides/#faq">FAQs</a>
+                        <a href="../../glossary/">Glossary</a>
+                        <a href="../../about/">About</a>
+                    </div>
+                </div>
+                <a href="../../contact/" class="btn btn-primary btn-nav">Contact</a>
+            
             </nav>
             <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
                 <span></span><span></span><span></span>
@@ -204,40 +242,48 @@
         </div>
     </header>
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
-        <span class="mobile-label">Paths</span>
-        <a href="../../for-homeowners/">Homeowners</a>
-        <a href="../../for-architects/">Architects</a>
-        <a href="../../for-installers/">Installers</a>
-        <a href="../../about/">About</a>
-        <a href="../../will-it-work/">Will it work?</a>
-        <a href="../../contact/">Book assessment</a>
-        <span class="mobile-label">Applications</span>
-        <a href="../../solutions/">The Problem</a>
-        <a href="../../solutions/">The System</a>
-        <a href="../../solutions/internal-walls/">Internal walls</a>
-        <a href="../../solutions/external-walls/">External walls</a>
-        <a href="../../solutions/floors/">Floors</a>
-        <a href="../../display/">Demo house</a>
-        <span class="mobile-label">Products</span>
-        <a href="../../products/">Products</a>
-        <a href="../../products/perlitherm/">PerliTherm</a>
-        <a href="../../products/gelpanel/">AeroGel</a>
-        <a href="../../products/perliscatch/">PerliScratch</a>
-        <a href="../../products/perlimessh/">PerliMesh</a>
-        <a href="../../products/aerobond/">AeroBond</a>
-        <a href="../../products/perlifinish/">PerliFinish</a>
-        <a href="../../products/perlibase/">PerliBase</a>
-        <a href="../../products/perlistruct/">PerliStruct</a>
-        <a href="../../products/perlilay/">PerliScreed</a>
-        <a href="../../products/perlimat/">PerliMat</a>
-        <span class="mobile-label">Projects and journal</span>
-        <a href="../../projects/">Projects</a>
-        <a href="../../projects/kerry-cottage-perthshire/">Kerry Cottage, Perthshire</a>
-        <a href="../../projects/kerry-cottage/">17th-century Cotswold farmhouse</a>
-        <a href="../../projects/bristol-mansion-block/">Victorian mansion block, Bristol</a>
-        <a href="../../guides/">Journal</a>
-        <a href="../../privacy/">Privacy</a>
+        <details class="mobile-group">
+            <summary>Solutions</summary>
+            <a href="../../solutions/">Overview</a>
+            <a href="../../solutions/internal-walls/">Internal walls</a>
+            <a href="../../solutions/external-walls/">External walls</a>
+            <a href="../../solutions/floors/">Floors</a>
+        </details>
+        <details class="mobile-group">
+            <summary>Products</summary>
+            <a href="../../products/">All products</a>
+            <a href="../../products/perliscatch/">PerliScratch</a>
+            <a href="../../products/perlitherm/">PerliTherm</a>
+            <a href="../../products/aerobond/">AeroBond</a>
+            <a href="../../products/gelpanel/">GelPanel</a>
+            <a href="../../products/perlifinish/">PerliFinish</a>
+            <a href="../../products/perlimessh/">PerliMesh</a>
+            <a href="../../products/perlimat/">PerliMat</a>
+            <a href="../../products/perlibase/">PerliBase</a>
+            <a href="../../products/perlistruct/">PerliStruct</a>
+            <a href="../../products/perlilay/">PerliFlow</a>
+            <a href="../../products/geogrid/">GeoGrid</a>
+            <a href="../../products/breatheprimer/">BreathePrimer</a>
+            <a href="../../products/breathepaint/">BreathePaint</a>
+        </details>
+        <details class="mobile-group">
+            <summary>Projects</summary>
+            <a href="../../projects/">All projects</a>
+            <a href="../../projects/kerry-cottage-perthshire/">Kerry Cottage, Perthshire</a>
+            <a href="../../projects/kerry-cottage/">Cotswold farmhouse</a>
+            <a href="../../projects/bristol-mansion-block/">Bristol mansion block</a>
+        </details>
+        <details class="mobile-group">
+            <summary>Advice</summary>
+            <a href="../../will-it-work/">Will it work?</a>
+            <a href="../../guides/">Journal</a>
+            <a href="../../guides/#faq">FAQs</a>
+            <a href="../../glossary/">Glossary</a>
+            <a href="../../about/">About</a>
+        </details>
+        <a href="../../contact/">Contact</a>
         <a href="tel:01285407088">01285 407088</a>
+    
     </nav>
     <main id="main">
         <header class="journal-hero grain">
@@ -281,7 +327,7 @@
                         <h2 id="u-values-breathetherm-can-reach-on-solid-masonry">U-values BreatheTherm can reach on solid masonry</h2>
                         <p>Depending on the thickness available and the existing wall, BreatheTherm systems can achieve U-values between 0.17 and 0.45 W/m²K.</p>
                         <p>A typical 50 mm <a href="/products/perlitherm/">PerliTherm</a> build-up on a 215 mm solid brick wall achieves approximately 0.35 W/m²K. Lambda is 0.064 W/m·K. Sd is 0.2 to 0.4 m, so the coat stays vapour-open at that thickness.</p>
-                        <p>Where reveals, panelling or listed joinery limit the build-up, 10 mm <a href="/products/gelpanel/">AeroGel</a> (lambda 0.017 W/m·K) is the extra layer. Combined with PerliTherm in the wall plane, constrained reveals can reach around 0.17 W/m²K. That is not a promise for every junction. It is what the products can do when the geometry allows.</p>
+                        <p>Where reveals, panelling or listed joinery limit the build-up, 10 mm <a href="/products/gelpanel/">GelPanel</a> (lambda 0.017 W/m·K) is the extra layer. Combined with PerliTherm in the wall plane, constrained reveals can reach around 0.17 W/m²K. That is not a promise for every junction. It is what the products can do when the geometry allows.</p>
                         <p><a href="/products/perliscatch/">PerliScratch</a> is not there to chase the U-value. It is the keyed lime-perlite coat that lets the insulating body grip masonry without a vapour-closed adhesive.</p>
                         <h2 id="how-hygrothermal-modelling-tests-a-proposed-thickness">How hygrothermal modelling tests a proposed thickness</h2>
                         <p>A U-value is a steady-state heat-loss figure. It does not tell you whether the wall dries in January after a week of rain. <a href="/glossary/#hygrothermal-assessment">Hygrothermal assessment</a> does that job. It looks at heat and moisture together, over time, for a specific build-up.</p>
@@ -291,10 +337,10 @@
                         <h2 id="part-l-epcs-and-what-a-traditional-wall-can-honestly-achieve">Part L, EPCs and what a traditional wall can honestly achieve</h2>
                         <p><a href="/glossary/#part-l">Part L</a> sets the energy efficiency rules in the Building Regulations. Existing buildings are not new dwellings, and historic fabric has provisions that recognise that a listed or traditional wall cannot always take a new-build U-value.</p>
                         <p>An <a href="/glossary/#epc">EPC</a> will still ask for a number. That number should describe a build-up the wall can carry. A vapour-closed lining that looks good on the certificate and wets the joist ends is not compliance in any sense that matters to the building.</p>
-                        <p>If you are specifying, say what U-value the chosen thickness delivers on that wall, and say what moisture evidence sits behind it. The <a href="/for-architects/">architect pack</a> is set up for that conversation. Occupiers can <a href="/contact/">book a free assessment</a> and get a site-specific figure instead of a catalogue one.</p>
+                        <p>If you are specifying, say what U-value the chosen thickness delivers on that wall, and say what moisture evidence sits behind it. Occupiers can <a href="/contact/">book a free assessment</a> and get a site-specific figure instead of a catalogue one.</p>
                         <h2 id="specifying-thickness-without-trapping-moisture">Specifying thickness without trapping moisture</h2>
                         <p>Keep the lining vapour-open. That is the first control, before millimetres. Then choose thickness from the wall, the exposure and the room, not from a target copied off a new house.</p>
-                        <p>Use PerliTherm in the plane where 50 mm is acceptable. Use AeroGel where it is not. Do not thicken a closed system to "make the U-value work". Walk the stack in the <a href="/solutions/internal-walls/">internal wall layer guide</a> so every coat has a job.</p>
+                        <p>Use PerliTherm in the plane where 50 mm is acceptable. Use GelPanel where it is not. Do not thicken a closed system to "make the U-value work". Walk the stack in the <a href="/solutions/internal-walls/">internal wall layer guide</a> so every coat has a job.</p>
                         <p>If the risk is unclear, model it. If the building is listed, pair this note with <a href="/guides/internal-insulation-listed-building-consent/">internal insulation and listed building consent</a>. The U-value is one output of a good specification. It is not the specification.</p>
                     </div>
                 </div>
@@ -306,7 +352,7 @@
                     <div class="journal-aside-card">
                         <p>In the system</p>
                         <div class="journal-products">
-<a href="../../products/perlitherm/"><span class="jp-name">PerliTherm</span><p class="jp-note">50 mm lime-perlite body, about 0.35 W/m²K on typical 215 mm brick.</p></a><a href="../../products/gelpanel/"><span class="jp-name">AeroGel</span><p class="jp-note">10 mm thermal boost in reveals, taking tight geometry toward 0.17 W/m²K.</p></a><a href="../../products/perliscatch/"><span class="jp-name">PerliScratch</span><p class="jp-note">The keyed coat that starts a vapour-open build-up on the masonry.</p></a>
+<a href="../../products/perlitherm/"><span class="jp-name">PerliTherm</span><p class="jp-note">50 mm lime-perlite body, about 0.35 W/m²K on typical 215 mm brick.</p></a><a href="../../products/gelpanel/"><span class="jp-name">GelPanel</span><p class="jp-note">10 mm thermal boost in reveals, taking tight geometry toward 0.17 W/m²K.</p></a><a href="../../products/perliscatch/"><span class="jp-name">PerliScratch</span><p class="jp-note">The keyed coat that starts a vapour-open build-up on the masonry.</p></a>
                         </div>
                     </div>
                     <div class="journal-aside-card">
@@ -328,7 +374,7 @@
                 <div class="faq-list">
                     <details class="faq-item" open>
                         <summary>What U-value can BreatheTherm achieve on a solid wall?</summary>
-                        <div class="faq-body">Depending on thickness and the existing wall, BreatheTherm systems sit between about 0.17 and 0.45 W/m²K. A typical 50mm PerliTherm build-up on 215mm solid brick is about 0.35 W/m²K. Combining PerliTherm with 10mm AeroGel in constrained reveals can reach about 0.17 W/m²K.</div>
+                        <div class="faq-body">Depending on thickness and the existing wall, BreatheTherm systems sit between about 0.17 and 0.45 W/m²K. A typical 50mm PerliTherm build-up on 215mm solid brick is about 0.35 W/m²K. Combining PerliTherm with 10mm GelPanel in constrained reveals can reach about 0.17 W/m²K.</div>
                     </details>
                     <details class="faq-item">
                         <summary>Is a lower U-value always better with internal insulation?</summary>
@@ -344,7 +390,7 @@
                     </details>
                     <details class="faq-item">
                         <summary>Why not just specify the thickest PerliTherm coat?</summary>
-                        <div class="faq-body">Because the masonry behind any internal insulation runs colder as the lining gets thicker. Room proportions, joinery and listed fabric also limit thickness. BreatheTherm mixes PerliTherm in the plane with AeroGel at tight junctions, instead of one extreme thickness everywhere.</div>
+                        <div class="faq-body">Because the masonry behind any internal insulation runs colder as the lining gets thicker. Room proportions, joinery and listed fabric also limit thickness. BreatheTherm mixes PerliTherm in the plane with GelPanel at tight junctions, instead of one extreme thickness everywhere.</div>
                     </details>
                 </div>
             </div>
@@ -386,18 +432,12 @@
                 <p>Breathable mineral insulation for the UK’s pre-1919 and listed buildings. Walls and floors that can breathe while the home stays warm.</p>
                 <p><a href="tel:01285407088">01285 407088</a><br>
                     <a href="mailto:hello@breathetherm.co.uk">hello@breathetherm.co.uk</a></p>
-                <p class="footer-audiences">
-                    <a href="../../for-homeowners/" data-role="owner">Homeowners</a>
-                    <a href="../../for-architects/" data-role="architect">Architects</a>
-                    <a href="../../for-installers/" data-role="installer">Installers</a>
-                </p>
                 <p>Company no: 16491516 &nbsp;·&nbsp; VAT: 505 972 871</p>
             </div>
             <div class="footer-col">
                 <h5>Navigate</h5>
-                <a href="../../solutions/#problem">The Problem</a>
-                <a href="../../solutions/#approach">The System</a>
-                <a href="../../solutions/internal-walls/">Layer Guide</a>
+                <a href="../../solutions/">Solutions</a>
+                <a href="../../solutions/internal-walls/">Internal walls</a>
                 <a href="../../solutions/external-walls/">External walls</a>
                 <a href="../../solutions/floors/">Floors</a>
                 <a href="../../projects/">Projects</a>
@@ -405,29 +445,28 @@
                 <a href="../../glossary/">Glossary</a>
             </div>
             <div class="footer-col">
-                <h5>For you</h5>
-                <a href="../../for-homeowners/">Homeowners</a>
-                <a href="../../for-architects/">Architects</a>
-                <a href="../../for-installers/">Installers</a>
+                <h5>Visit</h5>
                 <a href="../../about/">About</a>
                 <a href="../../will-it-work/">Will it work?</a>
-                <a href="../../contact/">Book assessment</a>
-                <a href="../../display/">Demo house</a>
+                <a href="../../contact/">Contact</a>
                 <a href="../../privacy/">Privacy</a>
             </div>
             <div class="footer-col">
                 <h5>Products</h5>
                 <a href="../../products/">Products</a>
-                <a href="../../products/perlitherm/">PerliTherm</a>
-                <a href="../../products/gelpanel/">AeroGel</a>
                 <a href="../../products/perliscatch/">PerliScratch</a>
-                <a href="../../products/perlimessh/">PerliMesh</a>
+                <a href="../../products/perlitherm/">PerliTherm</a>
                 <a href="../../products/aerobond/">AeroBond</a>
+                <a href="../../products/gelpanel/">GelPanel</a>
                 <a href="../../products/perlifinish/">PerliFinish</a>
+                <a href="../../products/perlimessh/">PerliMesh</a>
+                <a href="../../products/perlimat/">PerliMat</a>
                 <a href="../../products/perlibase/">PerliBase</a>
                 <a href="../../products/perlistruct/">PerliStruct</a>
-                <a href="../../products/perlilay/">PerliScreed</a>
-                <a href="../../products/perlimat/">PerliMat</a>
+                <a href="../../products/perlilay/">PerliFlow</a>
+                <a href="../../products/geogrid/">GeoGrid</a>
+                <a href="../../products/breatheprimer/">BreathePrimer</a>
+                <a href="../../products/breathepaint/">BreathePaint</a>
             </div>
         </div>
         <div class="footer-base">
@@ -437,6 +476,10 @@
             </div>
         </div>
     </footer>
+    <div class="mobile-cta" id="mobileCta">
+        <a href="tel:01285407088" class="btn btn-ghost">Call</a>
+        <a href="../../contact/" class="btn btn-primary">Enquire</a>
+    </div>
     <script src="../../main.js"></script>
 </body>
 </html>

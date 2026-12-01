@@ -37,6 +37,14 @@
       ham?.setAttribute('aria-expanded', 'false');
     });
   });
+  qsa('#mobile-nav details').forEach((block) => {
+    block.addEventListener('toggle', () => {
+      if (!block.open) return;
+      qsa('#mobile-nav details').forEach((other) => {
+        if (other !== block) other.removeAttribute('open');
+      });
+    });
+  });
 
   const revealObs = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
@@ -431,7 +439,7 @@
   function enquirySubject(f, data) {
     const who = data.name || data['first-name'] || '';
     const what = f.dataset.formName || 'Website enquiry';
-    return who ? `${what} — ${who}` : what;
+    return who ? `${what}: ${who}` : what;
   }
 
   function mailtoHref(subject, data) {
@@ -484,7 +492,7 @@
     const auto = f.dataset.fallbackAuto !== 'false';
     const heading = document.createElement('h3');
     heading.textContent = result.reason === 'error'
-      ? 'That didn’t send — your details are safe'
+      ? 'That didn’t send. Your details are safe'
       : 'One more step to send';
     const copy = document.createElement('p');
     if (result.reason === 'error') {
@@ -494,7 +502,7 @@
     } else {
       copy.textContent = auto
         ? 'Your email app is opening with your details. Press send and it reaches us.'
-        : 'Email your details to us, or carry on — your answer is ready.';
+        : 'Email your details to us, or carry on. Your answer is ready.';
     }
     const actions = document.createElement('p');
     actions.className = 'form-fallback-actions';
@@ -558,6 +566,15 @@
     });
   }
 
+
+  const productParam = new URLSearchParams(window.location.search).get('product');
+  if (productParam) {
+    const hidden = qs('#c-product');
+    if (hidden) hidden.value = productParam;
+    const message = qs('#c-message');
+    if (message && !message.value) message.value = 'Enquiry about ' + productParam;
+  }
+
   qsa('form[data-lead-form]').forEach(bindLeadForm);
 
   qsa('a[href^="#"]').forEach((anchor) => {
@@ -577,13 +594,17 @@
   function updateMobileCta() {
     if (!mobileCta) return;
     const wide = window.matchMedia('(max-width: 768px)').matches;
-    const pastHero = window.scrollY > 420;
+    const pastHero = window.scrollY > 220;
     const contactBox = contact?.getBoundingClientRect();
     const contactIn = contactBox && contactBox.top < window.innerHeight && contactBox.bottom > 80;
     const explorer = qs('#explorer');
     const explorerBox = explorer?.getBoundingClientRect();
     const explorerIn = explorerBox && explorerBox.top < window.innerHeight - 80 && explorerBox.bottom > 120;
-    const on = wide && pastHero && !contactIn && !explorerIn;
+    const formIn = qsa('form[data-lead-form], .lead-form, .form-input, textarea.form-input').some((el) => {
+      const box = el.getBoundingClientRect();
+      return box.top < window.innerHeight - 24 && box.bottom > window.innerHeight - 160;
+    });
+    const on = wide && pastHero && !contactIn && !explorerIn && !formIn && !document.body.classList.contains('page-contact');
     mobileCta.classList.toggle('is-on', on);
     document.body.classList.toggle('has-mobile-cta', on);
   }

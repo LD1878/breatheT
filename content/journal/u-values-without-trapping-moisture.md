@@ -22,7 +22,7 @@ products:
   - name: PerliTherm
     href: /products/perlitherm/
     note: 50 mm lime-perlite body, about 0.35 W/m²K on typical 215 mm brick.
-  - name: AeroGel
+  - name: GelPanel
     href: /products/gelpanel/
     note: 10 mm thermal boost in reveals, taking tight geometry toward 0.17 W/m²K.
   - name: PerliScratch
@@ -37,7 +37,7 @@ related:
     title: Reading a wall before specifying thickness
 faq:
   - q: What U-value can BreatheTherm achieve on a solid wall?
-    a: Depending on thickness and the existing wall, BreatheTherm systems sit between about 0.17 and 0.45 W/m²K. A typical 50mm PerliTherm build-up on 215mm solid brick is about 0.35 W/m²K. Combining PerliTherm with 10mm AeroGel in constrained reveals can reach about 0.17 W/m²K.
+    a: Depending on thickness and the existing wall, BreatheTherm systems sit between about 0.17 and 0.45 W/m²K. A typical 50mm PerliTherm build-up on 215mm solid brick is about 0.35 W/m²K. Combining PerliTherm with 10mm GelPanel in constrained reveals can reach about 0.17 W/m²K.
   - q: Is a lower U-value always better with internal insulation?
     a: No. Extra thickness makes the original masonry colder. If the lining is too vapour-resistant, or too thick for that wall's drying capacity, moisture risk rises. The right U-value is the one the wall can carry, confirmed by survey and, where needed, hygrothermal modelling.
   - q: When is hygrothermal modelling needed?
@@ -45,7 +45,7 @@ faq:
   - q: Can I meet Part L on a traditional solid wall?
     a: Sometimes, not always, and not by copying a new-build target onto historic masonry. Part L has provisions for existing buildings. A vapour-open lining that improves the U-value honestly is better than a vapour-closed lining that hits a number and wets the wall.
   - q: Why not just specify the thickest PerliTherm coat?
-    a: Because the masonry behind any internal insulation runs colder as the lining gets thicker. Room proportions, joinery and listed fabric also limit thickness. BreatheTherm mixes PerliTherm in the plane with AeroGel at tight junctions, instead of one extreme thickness everywhere.
+    a: Because the masonry behind any internal insulation runs colder as the lining gets thicker. Room proportions, joinery and listed fabric also limit thickness. BreatheTherm mixes PerliTherm in the plane with GelPanel at tight junctions, instead of one extreme thickness everywhere.
 ---
 
 More insulation generally means less heat loss, but [internal wall insulation](/glossary/#internal-wall-insulation-iwi) also makes the original masonry colder. That colder masonry can hold moisture for longer, which is why chasing the lowest [U-value](/glossary/#u-value) on a solid wall is not automatically the safest specification. There is no universal safe thickness. Every wall behaves differently depending on its construction, condition and exposure. BreatheTherm combines insulating perlite renders with high-performance aerogel so the thickness can follow the building. The goal is worthwhile thermal improvement without compromising the fabric.
@@ -72,7 +72,7 @@ Depending on the thickness available and the existing wall, BreatheTherm systems
 
 A typical 50 mm [PerliTherm](/products/perlitherm/) build-up on a 215 mm solid brick wall achieves approximately 0.35 W/m²K. Lambda is 0.064 W/m·K. Sd is 0.2 to 0.4 m, so the coat stays vapour-open at that thickness.
 
-Where reveals, panelling or listed joinery limit the build-up, 10 mm [AeroGel](/products/gelpanel/) (lambda 0.017 W/m·K) is the extra layer. Combined with PerliTherm in the wall plane, constrained reveals can reach around 0.17 W/m²K. That is not a promise for every junction. It is what the products can do when the geometry allows.
+Where reveals, panelling or listed joinery limit the build-up, 10 mm [GelPanel](/products/gelpanel/) (lambda 0.017 W/m·K) is the extra layer. Combined with PerliTherm in the wall plane, constrained reveals can reach around 0.17 W/m²K. That is not a promise for every junction. It is what the products can do when the geometry allows.
 
 [PerliScratch](/products/perliscatch/) is not there to chase the U-value. It is the keyed lime-perlite coat that lets the insulating body grip masonry without a vapour-closed adhesive.
 
@@ -92,12 +92,12 @@ Modelling is not a substitute for a dry wall. If the masonry is already wet, or 
 
 An [EPC](/glossary/#epc) will still ask for a number. That number should describe a build-up the wall can carry. A vapour-closed lining that looks good on the certificate and wets the joist ends is not compliance in any sense that matters to the building.
 
-If you are specifying, say what U-value the chosen thickness delivers on that wall, and say what moisture evidence sits behind it. The [architect pack](/for-architects/) is set up for that conversation. Occupiers can [book a free assessment](/contact/) and get a site-specific figure instead of a catalogue one.
+If you are specifying, say what U-value the chosen thickness delivers on that wall, and say what moisture evidence sits behind it. Occupiers can [book a free assessment](/contact/) and get a site-specific figure instead of a catalogue one.
 
 ## Specifying thickness without trapping moisture
 
 Keep the lining vapour-open. That is the first control, before millimetres. Then choose thickness from the wall, the exposure and the room, not from a target copied off a new house.
 
-Use PerliTherm in the plane where 50 mm is acceptable. Use AeroGel where it is not. Do not thicken a closed system to "make the U-value work". Walk the stack in the [internal wall layer guide](/solutions/internal-walls/) so every coat has a job.
+Use PerliTherm in the plane where 50 mm is acceptable. Use GelPanel where it is not. Do not thicken a closed system to "make the U-value work". Walk the stack in the [internal wall layer guide](/solutions/internal-walls/) so every coat has a job.
 
 If the risk is unclear, model it. If the building is listed, pair this note with [internal insulation and listed building consent](/guides/internal-insulation-listed-building-consent/). The U-value is one output of a good specification. It is not the specification.

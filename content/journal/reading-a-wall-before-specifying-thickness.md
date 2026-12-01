@@ -22,7 +22,7 @@ products:
   - name: PerliTherm
     href: /products/perlitherm/
     note: Chosen for wall planes once masonry, exposure and junctions are understood.
-  - name: AeroGel
+  - name: GelPanel
     href: /products/gelpanel/
     note: Used at reveals and tight joinery after the survey shows where thickness will not fit.
   - name: PerliScratch
@@ -48,7 +48,7 @@ faq:
   - q: What if the wall is already damp?
     a: You do not insulate over an unresolved moisture source. Failed pointing, cement render, leaking gutters and ground levels that soak the base all have to be dealt with first. Breathable insulation is not a treatment for an active leak.
   - q: How does a BreatheTherm assessment turn into a specification?
-    a: We record the wall, the junctions and the brief, then recommend a build-up. PerliTherm for planes that can take it, AeroGel where they cannot, lime coats throughout. You get a thickness that belongs to that building, not a catalogue default.
+    a: We record the wall, the junctions and the brief, then recommend a build-up. PerliTherm for planes that can take it, GelPanel where they cannot, lime coats throughout. You get a thickness that belongs to that building, not a catalogue default.
 ---
 
 No two traditional walls are quite the same. Before recommending insulation, we assess the masonry, existing plaster, pointing, moisture exposure, ventilation, and junctions around floors, ceilings and windows. We also consider the client's objectives, available space and thermal performance requirements. Only then do we recommend a suitable BreatheTherm build-up. The building determines the insulation specification. The catalogue does not.
@@ -75,7 +75,7 @@ Moisture mapping belongs here: salts, high meter readings at the base, staining 
 
 The wall plane is the easy drawing. The job lives at the edges.
 
-Window reveals, shutter boxes, joist ends, floor zones and ceiling lines decide whether 50 mm is possible, whether 10 mm [AeroGel](/products/gelpanel/) is required, or whether the lining has to stop and be detailed as a return. Ignore those junctions and you specify a thickness that cannot be built.
+Window reveals, shutter boxes, joist ends, floor zones and ceiling lines decide whether 50 mm is possible, whether 10 mm [GelPanel](/products/gelpanel/) is required, or whether the lining has to stop and be detailed as a return. Ignore those junctions and you specify a thickness that cannot be built.
 
 Ventilation is part of the wall's moisture budget. A well-insulated room with no extract at the kitchen or bathroom will push humidity at the new lining. The survey should say what ventilation exists, not assume the wall can absorb a lifestyle problem.
 
@@ -95,14 +95,14 @@ If the brief is "make it like a new house", the survey is where that gets transl
 
 ## From survey notes to a BreatheTherm build-up
 
-Once the wall is understood, the build-up is usually straightforward. PerliScratch on sound masonry. PerliTherm at the thickness the plane and the drying argument can carry. AeroGel at the junctions that cannot take that thickness. Lime finish. Mesh where the coat needs it.
+Once the wall is understood, the build-up is usually straightforward. PerliScratch on sound masonry. PerliTherm at the thickness the plane and the drying argument can carry. GelPanel at the junctions that cannot take that thickness. Lime finish. Mesh where the coat needs it.
 
 That stack is in the [internal wall layer guide](/solutions/internal-walls/). The survey is what chooses among those layers, and what sends a case to hygrothermal modelling instead of to a standard detail.
 
-Architects can put the same method in a drawing pack using the [for-architects](/for-architects/) notes. Homeowners and specifiers who want the wall read in person can [book a free assessment](/contact/). Thickness is the last number we write, not the first.
+Homeowners and specifiers who want the wall read in person can [book a free assessment](/contact/). Thickness is the last number we write, not the first.
 
 ## What you should have before anyone prices the lining
 
 A price without a survey is a guess. Before tendering, you should know the masonry, the coats that will stay or come off, the weather elevations, the junctions that limit thickness, and whether consent is in play.
 
-That is enough to choose PerliTherm, AeroGel, or both, and to say where the lining stops. It is also enough to keep a contractor from quoting a vapour-closed board because it was the familiar item on the last job. The survey is the document that makes the later drawings honest.
+That is enough to choose PerliTherm, GelPanel, or both, and to say where the lining stops. It is also enough to keep a contractor from quoting a vapour-closed board because it was the familiar item on the last job. The survey is the document that makes the later drawings honest.

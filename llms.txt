@@ -18,21 +18,23 @@ Canonical pages: https://www.breathetherm.co.uk/sitemap.xml
 - [Insulating heritage listed period properties](https://www.breathetherm.co.uk/solutions/internal-walls/): Breathable internal thermal upgrade to bare brick walls and a retained lath ceiling using PerliScratch, AeroBond, mesh, and PerliTherm.
 - [Breathable insulation and external walls](https://www.breathetherm.co.uk/solutions/external-walls/): External wall insulation on a period facade needs planning, and often listed building consent. Most BreatheTherm work is internal, so the street elevation stays as it is.
 - [Breathable floor insulation](https://www.breathetherm.co.uk/solutions/floors/): The insulating mineral underbase of the floor system. A vapour-open separator beneath the floor build-up.
-- [Breathable insulation demo house](https://www.breathetherm.co.uk/display/): Click a zone on the model to explore the build-up.
 
 ## Products
 
 - [Breathable insulation products](https://www.breathetherm.co.uk/products/): Every BreatheTherm product in its place: the breathable wall and floor build-ups, layer by layer, with typical thickness and lambda.
 - [PerliTherm thermal render for solid stone walls](https://www.breathetherm.co.uk/products/perlitherm/): PerliTherm perlite render. Expanded perlite bound with hydraulic lime. Thermal render for solid stone walls.
-- [Breathable aerogel insulation UK](https://www.breathetherm.co.uk/products/gelpanel/): An ultra-thin thermal boost where reveals and junctions are tight. Aerogel insulation UK.
+- [Breathable GelPanel insulation](https://www.breathetherm.co.uk/products/gelpanel/): An ultra-thin thermal boost where reveals and junctions are tight. Aerogel insulation UK.
 - [Breathable PerliScratch sealing coat](https://www.breathetherm.co.uk/products/perliscatch/): A keyed lime-perlite coat so the insulation can grip the masonry.
 - [Mesh in the breathable wall lining](https://www.breathetherm.co.uk/products/perlimessh/): PerliScratch, AeroBond, mesh, and PerliTherm.
 - [Breathable AeroBond adhesive](https://www.breathetherm.co.uk/products/aerobond/): Adhesive and basecoat in one, for aerogel and mineral layers.
 - [Breathable PerliFinish finish coat](https://www.breathetherm.co.uk/products/perlifinish/): A breathable lime finish, ready for decoration.
 - [PerliBase floor insulation](https://www.breathetherm.co.uk/products/perlibase/): The insulating mineral underbase of the floor system.
 - [PerliStruct floor slab](https://www.breathetherm.co.uk/products/perlistruct/): A structural lime-perlite screed that still lets vapour through.
-- [PerliScreed screed layer](https://www.breathetherm.co.uk/products/perlilay/): The vapour-open insulated floor finish.
+- [PerliFlow screed layer](https://www.breathetherm.co.uk/products/perlilay/): The vapour-open insulated floor finish.
 - [Breathable PerliMat geotextile](https://www.breathetherm.co.uk/products/perlimat/): A vapour-open separator beneath the floor build-up.
+- [BreathePrimer silicate primer](https://www.breathetherm.co.uk/products/breatheprimer/): Silicate surface primer for BreatheTherm finishes.
+- [BreathePaint silicate paint](https://www.breathetherm.co.uk/products/breathepaint/): Silicate paint for internal and external use.
+- [GeoGrid cellular confinement](https://www.breathetherm.co.uk/products/geogrid/): Cellular confinement grid used in the floor build-up.
 
 ## Journal
 
@@ -49,12 +51,6 @@ Canonical pages: https://www.breathetherm.co.uk/sitemap.xml
 - [Grade I Cotswold farmhouse insulation](https://www.breathetherm.co.uk/projects/kerry-cottage/): Grade I Cotswold farmhouse. Solid stone, cob and lime, lined internally. U-value 0.22, bills down 52%, elevation unchanged.
 - [Kerry Cottage, Perthshire: sandstone wall and floor insulation](https://www.breathetherm.co.uk/projects/kerry-cottage-perthshire/): Kerry Cottage, Perthshire. 450 mm sandstone walls lined internally and a new insulated floor: 77 m² of wall, 65 m² of floor, wall U-value down 76%.
 - [Did this Bristol block stay dry?](https://www.breathetherm.co.uk/projects/bristol-mansion-block/): Twelve flats, every external wall lined, sensors left in the walls. Zero moisture failures at 36 months. Bills down 71%.
-
-## Who it is for
-
-- [Breathable insulation for homeowners](https://www.breathetherm.co.uk/for-homeowners/): Reduce energy bills and eliminate damp without compromising the character or fabric of the construction.
-- [Breathable insulation for architects](https://www.breathetherm.co.uk/for-architects/): Full technical support from design stage to site sign-off and LPA approval.
-- [Breathable insulation for installers](https://www.breathetherm.co.uk/for-installers/): Join the approved installer network and tap into the UK's 5.9 million pre-1919 buildings waiting to be retrofitted properly. First in your area.
 
 ## Company
 
